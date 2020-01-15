@@ -1,3 +1,7 @@
+### This is the AWS lambda function used to send emails to users
+
+It uses a sample HTML template from Sendgrid and the _replace method _in python to insert variables from the quiz app post body into email.
+
 ```
 # Python 3.6 runtime
 
